@@ -3,7 +3,10 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test:bdd": "cucumber-js --require features/step_definitions/**/*.js features",
+    "test:bdd:report": "cucumber-js --require features/step_definitions/**/*.js --format json:reports/cucumber-report.json features"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",

@@ -1,0 +1,513 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "example-playwright-bdd;open-playwright-site",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Open Playwright site",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 4209990399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I open the Playwright homepage",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 5,
+            "name": "I see \"Playwright\" in the title",
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1171315599
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "example-playwright-bdd",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Example Playwright BDD",
+    "tags": [],
+    "uri": "features\\example.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "parabank-authentication-and-registration;verify-login-page---para-bank",
+        "keyword": "Scenario",
+        "line": 6,
+        "name": "Verify Login page - Para Bank",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1883636800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I open \"https://parabank.parasoft.com/parabank/index.htm?ConnType=JDBC\"",
+            "match": {
+              "location": "features\\step_definitions\\paraBankLogin.js:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3754577400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "I should see the \"Customer Login\" section",
+            "match": {
+              "location": "features\\step_definitions\\paraBankLogin.js:38"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 81464299
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "Field",
+                      "Type"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Username",
+                      "Textbox"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Password",
+                      "Textbox"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Login",
+                      "Button"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Forgot login info?",
+                      "Link"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Register",
+                      "Link"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "And ",
+            "line": 8,
+            "name": "the following fields are present:",
+            "match": {
+              "location": "features\\step_definitions\\paraBankLogin.js:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 28162800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 946588100
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "parabank-authentication-and-registration;verify-'register'-functionality",
+        "keyword": "Scenario",
+        "line": 16,
+        "name": "Verify 'Register' functionality",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1320398799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I open \"https://parabank.parasoft.com/parabank/index.htm?ConnType=JDBC\"",
+            "match": {
+              "location": "features\\step_definitions\\paraBankLogin.js:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4511615200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "I click the \"Register\" link",
+            "match": {
+              "location": "features\\step_definitions\\paraBankLogin.js:49"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2667931899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "I should see the header \"Signing up is easy!\"",
+            "match": {
+              "location": "features\\step_definitions\\paraBankLogin.js:58"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 31205300
+            }
+          },
+          {
+            "arguments": [
+              {
+                "content": "If you have an account with us you can sign-up for free instant online access. You will have to provide some personal information.",
+                "line": 20
+              }
+            ],
+            "keyword": "And ",
+            "line": 19,
+            "name": "I should see the subheader text:",
+            "match": {
+              "location": "features\\step_definitions\\paraBankLogin.js:64"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5630600
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "Field"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "First Name"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Last Name"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Address"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "City"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "State"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Zip Code"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Phone"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "SSN"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Username"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Password"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Confirm"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "And ",
+            "line": 23,
+            "name": "the following input fields are present:",
+            "match": {
+              "location": "features\\step_definitions\\paraBankLogin.js:70"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 49329000
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "First Name",
+                      "Last Name",
+                      "Address",
+                      "City",
+                      "State",
+                      "Zip Code",
+                      "Phone",
+                      "SSN",
+                      "Username",
+                      "Password",
+                      "Confirm"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Satyajeet",
+                      "Tiwari",
+                      "Stellar Homes",
+                      "Pune",
+                      "Maharashtra",
+                      "413508",
+                      "+91 8263874727",
+                      "100",
+                      "Satiwari4",
+                      "Satiwari",
+                      "Satiwari"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "When ",
+            "line": 36,
+            "name": "I fill the registration form with:",
+            "match": {
+              "location": "features\\step_definitions\\paraBankLogin.js:75"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 268564000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 39,
+            "name": "I click the \"Register\" button",
+            "match": {
+              "location": "features\\step_definitions\\paraBankLogin.js:81"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1080215599
+            }
+          },
+          {
+            "arguments": [
+              {
+                "content": "Welcome Satiwari4\nYour account was created successfully. You are now logged in.",
+                "line": 41
+              }
+            ],
+            "keyword": "Then ",
+            "line": 40,
+            "name": "I should see a confirmation message containing:",
+            "match": {
+              "location": "features\\step_definitions\\paraBankLogin.js:93"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 26068599,
+              "error_message": "AssertionError [ERR_ASSERTION]: Confirmation message \"Welcome Satiwari4\" is not visible\n    + expected - actual\n\n    -false\n    +true\n\n    at World.<anonymous> (C:\\playwrightBDD-Satyajeet\\features\\step_definitions\\paraBankLogin.js:97:5)"
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1400700699
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "parabank-authentication-and-registration;verify-login-functionality---parabank",
+        "keyword": "Scenario",
+        "line": 46,
+        "name": "Verify Login functionality - ParaBank",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2661407599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "I open \"https://parabank.parasoft.com/parabank/index.htm?ConnType=JDBC\"",
+            "match": {
+              "location": "features\\step_definitions\\paraBankLogin.js:33"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4233670399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 47,
+            "name": "I am on the \"Customer Login\" section",
+            "match": {
+              "location": "features\\step_definitions\\paraBankLogin.js:102"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 56257499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 48,
+            "name": "I enter username \"Satiwari4\" and password \"Satiwari\"",
+            "match": {
+              "location": "features\\step_definitions\\paraBankLogin.js:108"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3168163599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 49,
+            "name": "I click the \"Login\" button",
+            "match": {
+              "location": "features\\step_definitions\\paraBankLogin.js:81"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 30016203099,
+              "error_message": "Error: function timed out, ensure the promise resolves within 30000 milliseconds\n    at Timeout.<anonymous> (C:\\playwrightBDD-Satyajeet\\node_modules\\@cucumber\\cucumber\\lib\\time.js:64:20)\n    at listOnTimeout (node:internal/timers:605:17)\n    at process.processTimers (node:internal/timers:541:7)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 50,
+            "name": "I should see my account Balance on the page",
+            "match": {
+              "location": "features\\step_definitions\\paraBankLogin.js:113"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 604719299
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "parabank-authentication-and-registration",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "ParaBank Authentication and Registration",
+    "tags": [],
+    "uri": "features\\paraBankLogin.feature"
+  }
+]
